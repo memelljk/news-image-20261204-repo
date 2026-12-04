@@ -16,12 +16,14 @@ list in `stories.py`:
 - **DATE CHECK strip:** every story carries its own date + source, so any
   date can be checked against the source named. Nothing is from before
   2 December 2026.
-- **Lead story:** Nvidia CEO Jensen Huang grilled by the US Senate (3 Dec,
-  BBC / Reuters).
-- **Markets box:** Bitcoin sinks ~12% to about $52,000, gold jumps 2.5%
-  (3 Dec, TradingView / Reuters).
-- **Top stories:** Kyiv's day of mourning, Ukraine's 918-drone reply,
-  the UAE quitting the Sudan Quad, the strongest El Niño on record.
+- **Lead story:** Kyiv marks its day of mourning (4 Dec, BBC / Kyiv
+  officials).
+- **Markets box:** Asia holds up at Friday's open — Nikkei +0.4%, Kospi
+  +0.9%, ASX +0.7%; US jobs data due today (4 Dec, InvestingLive /
+  TradingView).
+- **Top stories:** Ukraine's 918-drone reply, the strongest El Niño on
+  record, the UAE quitting the Sudan Quad, Syria's naval chief killed in
+  Saudi Arabia.
 - **The day in brief:** 30 more stories across regions and fields, all dated.
 - **Footer ticker:** three more items from the day.
 
