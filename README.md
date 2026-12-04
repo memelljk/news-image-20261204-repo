@@ -18,14 +18,36 @@ list in `stories.py`:
   2 December 2026.
 - **Lead story:** Kyiv marks its day of mourning (4 Dec, BBC / Kyiv
   officials).
-- **Markets box:** Asia holds up at Friday's open — Nikkei +0.4%, Kospi
-  +0.9%, ASX +0.7%; US jobs data due today (4 Dec, InvestingLive /
-  TradingView).
-- **Top stories:** Ukraine's 918-drone reply, the strongest El Niño on
-  record, the UAE quitting the Sudan Quad, Syria's naval chief killed in
-  Saudi Arabia.
+- **Markets box:** Asia tumbles as Bitcoin sinks — Nikkei −2.7%, Kospi
+  −3.1%, Bitcoin below $52,000, a two-year low; US jobs due 13:30 GMT
+  (4 Dec, Reuters).
+- **Top stories:** RBI's surprise 50-point rate hike to 6%, the Abby Choi
+  verdict (trio guilty, life terms), US jobs due today (~90,000 expected),
+  Kim Jong Un riding home by train at dawn — all 4 Dec.
 - **The day in brief:** 30 more stories across regions and fields, all dated.
 - **Footer ticker:** three more items from the day.
+
+## Honest dating (afternoon refresh, ~09:15 UTC 4 Dec)
+
+The morning edition had only 5 of 36 stories truly dated 4 December — the
+day was two hours old in UTC. This refresh replaces 2–3 Dec stories with
+events that happened, were announced, or were first reported on 4 Dec 2026
+(Europe's day, Asia's Friday session, and US items due today):
+
+- **4 Dec: 19** — Kyiv mourning, Asia markets rout, RBI hike, Abby Choi
+  verdict, US jobs due, Kim's return, Iran's UN case, Bolton sentencing,
+  chess Game 9, F1 practice, Sara Duterte testifies, Jurong blast death,
+  StarHub sale, Sydney heatwave, 'The 14th' on Netflix, Baltic Leader,
+  Venezuela prisoner pledge, Trump–Hegseth, Gaza floods.
+- **3 Dec: 13** — still-running big stories (González returns, Gaza force,
+  Trump permitting bill, Huang hearing, Tiger's 77, Ukraine drones, El Niño,
+  UAE–Sudan, Syria navy chief, Epstein bill, Supreme Court, jobless claims,
+  NSA warning).
+- **2 Dec: 4** — Gaia data release, UN Africa hunger appeal, ADB Bangladesh,
+  Tencent chips shift.
+- **Before 2 Dec: 0.** Nothing is labelled 4 Dec unless its event,
+  announcement, release or first report falls on 4 Dec 2026. Items scheduled
+  later today are worded as happening/due today, with no invented outcome.
 
 ## How it runs
 

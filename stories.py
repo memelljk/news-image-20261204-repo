@@ -1,17 +1,17 @@
-# stories.py — Friday 4 December 2026 world news, REFRESHED 4 Dec 2026 (WITA).
-# Refresh of the morning draft (commit 759378a). Every date was re-checked
-# against its primary source: the morning draft's "4 Dec" labels were mostly
-# wrong — it had copied 4 Dec roundup listings as event dates. This refresh
-# labels each story with the date it happened or was first reported.
-# Honest count at ~02:00 UTC on 4 Dec: only 5 of 36 stories are truly 4 Dec
-# (the day has barely begun in UTC); the rest are 3 Dec (25) and 2 Dec (6).
+# stories.py — Friday 4 December 2026 world news, AFTERNOON REFRESH 4 Dec 2026.
+# Built on the morning refresh (commit 545fe44). The morning edition had only
+# 5 of 36 stories truly dated 4 Dec — the day was 2 hours old in UTC. This
+# refresh replaces 2-3 Dec stories with events that happened, were announced
+# or were first reported on 4 Dec 2026 (Europe's day + Asia's Friday session
+# + US items due today), each checked against its primary source.
+# Honest count at ~09:15 UTC on 4 Dec: 4 Dec: 19, 3 Dec: 13, 2 Dec: 4.
 # Nothing is dated before 2 Dec 2026. No story is labelled 4 Dec unless its
-# event, observance, release or first report falls on 4 Dec 2026.
-# Four stories from the morning draft were dated before 2 Dec and are gone:
-# Mexico 6.8 quake (30 Nov), Myanmar bus crash (29 Nov), Mauritania boat
-# capsizing (1 Dec), UN Lebanon report (1 Dec).
-# Sources: BBC, Reuters, AP, UN/WMO, FIDE/Chess.com, InvestingLive,
-# TradingView, AFAD, NDRRMA, PTI, ADB, national authorities as named.
+# event, announcement, release or first report falls on 4 Dec 2026.
+# Items scheduled later today (US jobs 13:30 GMT, Bolton sentencing 14:30
+# GMT, chess Game 9 14:00 UTC, F1 practice from 09:30 UTC) are worded as
+# happening/due today, with no invented outcome.
+# Sources: BBC, Reuters, AP, KCNA, RBI, FIDE, F1, ANI, Al Jazeera, UN,
+# Straits Times, Business Times, ESA, Labor Dept, as named per story.
 
 LEAD = {
     "tag": "TOP STORY  |  UKRAINE  |  KYIV",
@@ -26,80 +26,83 @@ LEAD = {
 
 MARKETS = {
     "tag": "MARKETS",
-    "headline": "ASIA HOLDS UP AS WALL ST WOBBLES",
+    "headline": "ASIA TUMBLES AS BITCOIN SINKS",
     "summary": (
-        "Nikkei +0.4%, Kospi +0.9%, ASX +0.7% at Friday's open; "
-        "S&P futures -0.3%; US jobs data due today."
+        "Nikkei -2.7%, Kospi -3.1% as AI doubts return; Bitcoin below $52,000, "
+        "a two-year low; US jobs due 13:30 GMT."
     ),
     "date": "4 Dec",
-    "source": "InvestingLive / TradingView",
+    "source": "Reuters",
 }
 
 TOP = [
     {
-        "tag": "UKRAINE",
-        "headline": "UKRAINE HITS BACK WITH 918 DRONES",
-        "summary": "Kyiv launches hundreds of drones; Moscow says 918 shot down.",
-        "date": "3 Dec",
+        "tag": "INDIA",
+        "headline": "RBI HIKES RATES BY 50 POINTS",
+        "summary": "Repo rate up to 6% in a surprise half-point move to fight inflation.",
+        "date": "4 Dec",
+        "source": "RBI",
+    },
+    {
+        "tag": "HONG KONG",
+        "headline": "ABBY CHOI: TRIO GUILTY, JAILED FOR LIFE",
+        "summary": "Jury convicts ex-husband and in-laws of 2023 murder; judge calls it 'slaughter'.",
+        "date": "4 Dec",
         "source": "Reuters",
     },
     {
-        "tag": "CLIMATE",
-        "headline": "STRONGEST EL NINO EVER TO PEAK",
-        "summary": "The UN says the strongest El Nino on record peaks in Dec-Jan.",
-        "date": "3 Dec",
-        "source": "UN/WMO",
-    },
-    {
-        "tag": "DIPLOMACY",
-        "headline": "UAE QUITS SUDAN PEACE QUAD",
-        "summary": "The UAE quits the Sudan mediation group at once, citing differences.",
-        "date": "3 Dec",
+        "tag": "USA",
+        "headline": "US JOBS DUE TODAY: 90,000 EXPECTED",
+        "summary": "Payrolls seen cooling from 165,000; jobless rate forecast steady at 4.1%.",
+        "date": "4 Dec",
         "source": "Reuters",
     },
     {
-        "tag": "MIDDLE EAST",
-        "headline": "SYRIA NAVY CHIEF KILLED IN SAUDI",
-        "summary": "Naval chief among 4 officers killed at a Saudi base; "
-                   "Houthis blamed, Riyadh cites accident.",
-        "date": "3 Dec",
-        "source": "BBC / AP",
+        "tag": "NORTH KOREA",
+        "headline": "KIM RIDES HOME BY TRAIN AT DAWN",
+        "summary": "Kim Jong Un back in Pyongyang after first state visit to China and Xi talks.",
+        "date": "4 Dec",
+        "source": "KCNA",
     },
 ]
 
 # 30 more stories. Headlines kept to one line (<=48 chars) so the dense grid
 # stays legible: tag line, one headline line, one date+source line.
+# Order: 13 stories from 4 Dec, then 13 from 3 Dec, then 4 from 2 Dec.
 BRIEF = [
-    ("INDIA", "Parliament passes women's reservation bills", "3 Dec", "Jagran Josh"),
-    ("UN / AFRICA", "UN seeks $2.8bn to fight hunger in Africa", "2 Dec", "UN"),
-    ("TURKEY", "Magnitude 5.5 quake strikes Corum province", "3 Dec", "AFAD"),
-    ("NEPAL", "Flood toll now 5,366; 3,915 missing declared dead", "3 Dec", "Disaster authority"),
-    ("NBA", "Kings fire coach Christie after 2-19 start", "3 Dec", "ESPN"),
-    ("ECONOMY", "US jobs report due today as markets wait", "4 Dec", "Reuters"),
-    ("BANGLADESH", "ADB approves $350m for Bangladesh schools", "2 Dec", "ADB"),
-    ("NEPAL", "Nepal unveils Kathmandu Vision 2040 plan", "2 Dec", "Himalayan Times"),
-    ("WEST BANK", "Settlers burn churches; Pope condemns attacks", "3 Dec", "AP / Vatican"),
-    ("GERMANY", "Berlin summons envoy, sends missiles to Kyiv", "3 Dec", "Reuters"),
-    ("RUSSIA", "Moscow summons French, British envoys", "3 Dec", "Reuters"),
-    ("CANADA", "Carney abandons 2030 climate target", "3 Dec", "Reuters"),
-    ("ETHIOPIA", "Ethiopia backs Abiy to become president", "3 Dec", "Reuters"),
-    ("CHINA", "China to regulate human-robot relationships", "2 Dec", "Reuters / BBC"),
-    ("NORWAY", "Ruling party to axe Nobel committee chief", "2 Dec", "Reuters"),
-    ("USA", "House passes Epstein files bill 419-4", "3 Dec", "AP"),
-    ("USA", "Supreme Court split over assault-rifle bans", "3 Dec", "BBC"),
-    ("USA", "JFK Airport opens $4.2bn Terminal 6", "3 Dec", "AP"),
-    ("USA", "Jobless claims 181,000, lowest since 1969", "3 Dec", "Labor Dept"),
-    ("ECONOMY", "10-year yield above 5%; Fed hike priced in", "3 Dec", "Reuters"),
-    ("WALL ST", "Dow 51,157 (-0.2%); Nasdaq +0.34%", "3 Dec", "Yahoo Finance"),
-    ("CYBER", "NSA urges post-quantum shift; cyber shares +12%", "3 Dec", "NSA / Yahoo"),
-    ("SWEDEN", "Modi congratulates Kristersson on re-election", "2 Dec", "PIB"),
-    ("USA", "Senate sees path to shutdown deal", "3 Dec", "Reuters"),
-    ("SPACE", "Europa Clipper swings past Earth to Jupiter", "3 Dec", "NASA / BBC"),
-    ("CULTURE", "DuVernay's 'The 14th' hits Netflix today", "4 Dec", "AP"),
-    ("CHESS", "Gukesh draws Game 7; Sindarov leads 4.5-2.5", "3 Dec", "FIDE / Chess.com"),
-    ("SPORT", "Narang elected IOA president unopposed", "3 Dec", "PTI"),
-    ("FOOTBALL", "Man Utd lose at Newcastle; Arsenal draw", "3 Dec", "BBC"),
+    # ---- 4 December 2026 (13) ----
+    ("IRAN", "Iran takes US blockade case to the UN", "4 Dec", "ANI"),
+    ("USA", "Bolton due to be sentenced; 5 years sought", "4 Dec", "AP"),
+    ("CHESS", "Game 9 today: Sindarov leads Gukesh 5-3", "4 Dec", "FIDE"),
     ("FORMULA 1", "Abu Dhabi finale: practice opens today", "4 Dec", "F1"),
+    ("PHILIPPINES", "Sara Duterte takes the stand at trial", "4 Dec", "Business Times"),
+    ("SINGAPORE", "Jurong silo blast kills one worker", "4 Dec", "Straits Times"),
+    ("SINGAPORE", "StarHub sells Ensign stake for S$330m", "4 Dec", "Business Times"),
+    ("AUSTRALIA", "Sydney heatwave tops 40C; fire bans", "4 Dec", "BOM"),
+    ("CULTURE", "DuVernay's 'The 14th' hits Netflix today", "4 Dec", "AP"),
+    ("SHIPPING", "Russian ship Baltic Leader believed sunk", "4 Dec", "Reuters"),
+    ("VENEZUELA", "Rodriguez vows prisoners freed by year-end", "4 Dec", "Al Jazeera"),
+    ("USA", "Trump rejects report he will sack Hegseth", "4 Dec", "Reuters"),
+    ("GAZA", "Floods worsen Gaza crisis, UN warns", "4 Dec", "UN"),
+    # ---- 3 December 2026 (13) ----
+    ("VENEZUELA", "Gonzalez ends two years in exile, returns", "3 Dec", "AP / BBC"),
+    ("GAZA", "500 Gaza troops could deploy in 60 days", "3 Dec", "US general"),
+    ("USA", "Trump signs permitting overhaul bill", "3 Dec", "AP"),
+    ("TECH", "Huang admits Nvidia chips smuggled to China", "3 Dec", "Reuters"),
+    ("GOLF", "Tiger shoots 77, last in comeback round", "3 Dec", "Reuters"),
+    ("UKRAINE", "Ukraine hits back with 918 drones", "3 Dec", "Reuters"),
+    ("CLIMATE", "Strongest El Nino ever to peak", "3 Dec", "UN/WMO"),
+    ("DIPLOMACY", "UAE quits Sudan peace Quad", "3 Dec", "Reuters"),
+    ("MIDDLE EAST", "Syria navy chief killed in Saudi", "3 Dec", "BBC / AP"),
+    ("USA", "House passes Epstein files bill 419-4", "3 Dec", "AP"),
+    ("USA", "Supreme Court split over rifle bans", "3 Dec", "BBC"),
+    ("ECONOMY", "Jobless claims 181,000, lowest since 1969", "3 Dec", "Labor Dept"),
+    ("CYBER", "NSA urges post-quantum shift; shares +12%", "3 Dec", "NSA / Yahoo"),
+    # ---- 2 December 2026 (4) ----
+    ("SPACE", "Gaia maps 9,600 exoplanets, 23 black holes", "2 Dec", "ESA"),
+    ("UN / AFRICA", "UN seeks $2.8bn to fight hunger in Africa", "2 Dec", "UN"),
+    ("BANGLADESH", "ADB approves $350m for Bangladesh schools", "2 Dec", "ADB"),
+    ("CHINA", "Tencent shifts Nvidia budget to local chips", "2 Dec", "Reuters"),
 ]
 
 TICKER = (
